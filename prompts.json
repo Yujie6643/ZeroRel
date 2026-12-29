@@ -1,0 +1,128 @@
+{
+  "answers": {
+    "yes": 10035,
+    "no": 912
+  },
+  "prompts": {
+    "top3": {
+      "align": {
+        "text": "This task is to predict if this driver will qualify in the top-3 for a race in the next 1 month or not. Predict the masked label for this sample. Label: [hidden]. Answer yes or no. Answer:",
+        "ids": [2028, 3465, 374, 311, 7168, 422, 420, 5696, 690, 26456, 304, 279, 1948, 12, 18, 369, 264, 7102, 304, 279, 1828, 220, 16, 2305, 477, 539, 13, 33810, 279, 43248, 2440, 369, 420, 6205, 13, 9587, 25, 510, 6397, 948, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "Is this driver's hidden qualifying position better than a peer's? Answer yes or no. Answer:",
+        "ids": [3957, 420, 5696, 596, 8340, 37214, 2361, 2731, 1109, 264, 14734, 596, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    },
+    "dnf": {
+      "align": {
+        "text": "Question: fill the masked column value. Table drivers. Is the following true for this row: a result for this driver with statusId other than 1 within 30 days? Answer yes or no. Answer:",
+        "ids": [14924, 25, 5266, 279, 43248, 3330, 907, 13, 6771, 12050, 13, 2209, 279, 2768, 837, 369, 420, 2872, 25, 264, 1121, 369, 420, 5696, 449, 2704, 769, 1023, 1109, 220, 16, 2949, 220, 966, 2919, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "Is this driver's hidden race position worse than a peer's? Answer yes or no. Answer:",
+        "ids": [3957, 420, 5696, 596, 8340, 7102, 2361, 11201, 1109, 264, 14734, 596, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    },
+    "ignore": {
+      "align": {
+        "text": "Use the history of this entity in the database. Will this user ignore more than two event invitations in the next seven days? Answer yes or no. Answer:",
+        "ids": [10464, 279, 3925, 315, 420, 5502, 304, 279, 4729, 13, 4946, 420, 1217, 10240, 810, 1109, 1403, 1567, 59769, 304, 279, 1828, 8254, 2919, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "Does this attendance row belong to this user? Answer yes or no. Answer:",
+        "ids": [22186, 420, 28116, 2872, 9352, 311, 420, 1217, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    },
+    "repeat": {
+      "align": {
+        "text": "This task is to predict whether a user will attend an event (by responding yes or maybe) in the next 7 days if they have already attended an event in the last 14 days. Predict the masked label for this sample. Label: [hidden]. Answer yes or no. Answer:",
+        "ids": [2028, 3465, 374, 311, 7168, 3508, 264, 1217, 690, 9604, 459, 1567, 320, 1729, 30438, 10035, 477, 7344, 8, 304, 279, 1828, 220, 22, 2919, 422, 814, 617, 2736, 18677, 459, 1567, 304, 279, 1566, 220, 975, 2919, 13, 33810, 279, 43248, 2440, 369, 420, 6205, 13, 9587, 25, 510, 6397, 948, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "This task is to predict whether a user will attend an event (by responding yes or maybe) in the next 7 days if they have already attended an event in the last 14 days. Predict the masked label for this sample. Label: [hidden]. Answer yes or no. Answer:",
+        "ids": [2028, 3465, 374, 311, 7168, 3508, 264, 1217, 690, 9604, 459, 1567, 320, 1729, 30438, 10035, 477, 7344, 8, 304, 279, 1828, 220, 22, 2919, 422, 814, 617, 2736, 18677, 459, 1567, 304, 279, 1566, 220, 975, 2919, 13, 33810, 279, 43248, 2440, 369, 420, 6205, 13, 9587, 25, 510, 6397, 948, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    },
+    "visits": {
+      "align": {
+        "text": "Forecast from prior records. Is the following event likely: visits to at least two different ads by this user within 4 days? Answer yes or no. Answer:",
+        "ids": [73559, 505, 4972, 7576, 13, 2209, 279, 2768, 1567, 4461, 25, 21728, 311, 520, 3325, 1403, 2204, 14058, 555, 420, 1217, 2949, 220, 19, 2919, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "Does this visit row belong to this user? Answer yes or no. Answer:",
+        "ids": [22186, 420, 4034, 2872, 9352, 311, 420, 1217, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    },
+    "clicks": {
+      "align": {
+        "text": "Question: fill the masked column value. Use only records available at the query date. Will this user click on ads at least twice in the next four days? Answer yes or no. Answer:",
+        "ids": [14924, 25, 5266, 279, 43248, 3330, 907, 13, 5560, 1193, 7576, 2561, 520, 279, 3319, 2457, 13, 4946, 420, 1217, 4299, 389, 14058, 520, 3325, 11157, 304, 279, 1828, 3116, 2919, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "Does this search row belong to this user? Answer yes or no. Answer:",
+        "ids": [22186, 420, 2778, 2872, 9352, 311, 420, 1217, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    },
+    "churn": {
+      "align": {
+        "text": "Question: Will this customer make no purchases in the next seven days? Answer yes or no. Answer:",
+        "ids": [14924, 25, 4946, 420, 6130, 1304, 912, 24393, 304, 279, 1828, 8254, 2919, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "Is this the wrong customer for this purchase row? Answer yes or no. Answer:",
+        "ids": [3957, 420, 279, 5076, 6130, 369, 420, 7782, 2872, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    },
+    "engagement": {
+      "align": {
+        "text": "Will this user vote, post or comment at least once in the next 91 days? Answer yes or no. Answer:",
+        "ids": [10149, 420, 1217, 7055, 11, 1772, 477, 4068, 520, 3325, 3131, 304, 279, 1828, 220, 5925, 2919, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "Does this post belong to this user? Answer yes or no. Answer:",
+        "ids": [22186, 420, 1772, 9352, 311, 420, 1217, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    },
+    "badge": {
+      "align": {
+        "text": "Will this user earn a badge in the next 91 days? Answer yes or no. Answer:",
+        "ids": [10149, 420, 1217, 7380, 264, 24914, 304, 279, 1828, 220, 5925, 2919, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "Was this badge awarded to this user? Answer yes or no. Answer:",
+        "ids": [27125, 420, 24914, 22034, 311, 420, 1217, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    },
+    "outcome": {
+      "align": {
+        "text": "Question: fill the masked column value. Will this study achieve its primary outcome in the next 365 days? The outcome is [hidden]. Answer yes or no. Answer:",
+        "ids": [14924, 25, 5266, 279, 43248, 3330, 907, 13, 4946, 420, 4007, 11322, 1202, 6156, 15632, 304, 279, 1828, 220, 12676, 2919, 30, 578, 15632, 374, 510, 6397, 948, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "Is the hidden p-value for this analysis smaller than that of a peer study? Answer yes or no. Answer:",
+        "ids": [3957, 279, 8340, 281, 19625, 369, 420, 6492, 9333, 1109, 430, 315, 264, 14734, 4007, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    },
+    "user-churn": {
+      "align": {
+        "text": "Question: Will this customer write no reviews in the next 91 days? Answer yes or no. Answer:",
+        "ids": [14924, 25, 4946, 420, 6130, 3350, 912, 8544, 304, 279, 1828, 220, 5925, 2919, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "Is this the wrong customer for this review? Answer yes or no. Answer:",
+        "ids": [3957, 420, 279, 5076, 6130, 369, 420, 3477, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    },
+    "item-churn": {
+      "align": {
+        "text": "Question: fill the masked column value. Will this product receive no reviews in the next 91 days? The outcome is [hidden]. Answer yes or no. Answer:",
+        "ids": [14924, 25, 5266, 279, 43248, 3330, 907, 13, 4946, 420, 2027, 5371, 912, 8544, 304, 279, 1828, 220, 5925, 2919, 30, 578, 15632, 374, 510, 6397, 948, 22559, 10035, 477, 912, 13, 22559, 25]
+      },
+      "cell": {
+        "text": "Is this the wrong product for this review? Answer yes or no. Answer:",
+        "ids": [3957, 420, 279, 5076, 2027, 369, 420, 3477, 30, 22559, 10035, 477, 912, 13, 22559, 25]
+      }
+    }
+  }
+}

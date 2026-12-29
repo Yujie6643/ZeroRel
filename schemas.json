@@ -1,0 +1,590 @@
+{
+  "rel-stack": {
+    "votes": {
+      "Id": "numerical",
+      "UserId": "numerical",
+      "PostId": "numerical",
+      "VoteTypeId": "numerical",
+      "CreationDate": "timestamp"
+    },
+    "posts": {
+      "Id": "numerical",
+      "OwnerUserId": "numerical",
+      "PostTypeId": "categorical",
+      "AcceptedAnswerId": "numerical",
+      "ParentId": "numerical",
+      "OwnerDisplayName": "text_embedded",
+      "Title": "text_embedded",
+      "Tags": "text_embedded",
+      "ContentLicense": "categorical",
+      "Body": "text_embedded",
+      "CreationDate": "timestamp"
+    },
+    "postLinks": {
+      "Id": "numerical",
+      "RelatedPostId": "numerical",
+      "PostId": "numerical",
+      "LinkTypeId": "categorical",
+      "CreationDate": "timestamp"
+    },
+    "users": {
+      "Id": "numerical",
+      "AccountId": "numerical",
+      "DisplayName": "text_embedded",
+      "Location": "text_embedded",
+      "WebsiteUrl": "text_embedded",
+      "AboutMe": "text_embedded",
+      "CreationDate": "timestamp"
+    },
+    "comments": {
+      "Id": "numerical",
+      "PostId": "numerical",
+      "UserId": "numerical",
+      "ContentLicense": "categorical",
+      "UserDisplayName": "text_embedded",
+      "Text": "text_embedded",
+      "CreationDate": "timestamp"
+    },
+    "badges": {
+      "Id": "numerical",
+      "UserId": "numerical",
+      "Class": "categorical",
+      "Name": "text_embedded",
+      "TagBased": "categorical",
+      "Date": "timestamp"
+    },
+    "postHistory": {
+      "Id": "numerical",
+      "PostId": "numerical",
+      "UserId": "numerical",
+      "PostHistoryTypeId": "numerical",
+      "UserDisplayName": "text_embedded",
+      "ContentLicense": "categorical",
+      "RevisionGUID": "text_embedded",
+      "Text": "text_embedded",
+      "Comment": "text_embedded",
+      "CreationDate": "timestamp"
+    }
+  },
+  "rel-trial": {
+    "outcomes": {
+      "id": "numerical",
+      "nct_id": "numerical",
+      "outcome_type": "text_embedded",
+      "title": "text_embedded",
+      "description": "text_embedded",
+      "time_frame": "text_embedded",
+      "population": "text_embedded",
+      "units": "text_embedded",
+      "units_analyzed": "text_embedded",
+      "dispersion_type": "categorical",
+      "param_type": "text_embedded",
+      "date": "timestamp"
+    },
+    "facilities": {
+      "facility_id": "numerical",
+      "name": "text_embedded",
+      "city": "text_embedded",
+      "state": "text_embedded",
+      "zip": "text_embedded",
+      "country": "text_embedded"
+    },
+    "drop_withdrawals": {
+      "id": "numerical",
+      "nct_id": "numerical",
+      "period": "text_embedded",
+      "reason": "text_embedded",
+      "count": "numerical",
+      "date": "timestamp"
+    },
+    "studies": {
+      "nct_id": "numerical",
+      "start_date": "timestamp",
+      "target_duration": "text_embedded",
+      "study_type": "categorical",
+      "acronym": "text_embedded",
+      "baseline_population": "text_embedded",
+      "brief_title": "text_embedded",
+      "official_title": "text_embedded",
+      "phase": "categorical",
+      "enrollment": "numerical",
+      "enrollment_type": "categorical",
+      "source": "text_embedded",
+      "number_of_arms": "numerical",
+      "number_of_groups": "numerical",
+      "has_dmc": "categorical",
+      "is_fda_regulated_drug": "categorical",
+      "is_fda_regulated_device": "categorical",
+      "is_unapproved_device": "categorical",
+      "is_us_export": "categorical",
+      "biospec_retention": "text_embedded",
+      "biospec_description": "text_embedded",
+      "source_class": "text_embedded",
+      "plan_to_share_ipd": "categorical",
+      "detailed_descriptions": "text_embedded",
+      "brief_summaries": "text_embedded"
+    },
+    "designs": {
+      "id": "numerical",
+      "nct_id": "numerical",
+      "allocation": "categorical",
+      "intervention_model": "categorical",
+      "observational_model": "text_embedded",
+      "primary_purpose": "text_embedded",
+      "time_perspective": "categorical",
+      "masking": "categorical",
+      "masking_description": "text_embedded",
+      "intervention_model_description": "text_embedded",
+      "subject_masked": "categorical",
+      "caregiver_masked": "categorical",
+      "investigator_masked": "categorical",
+      "outcomes_assessor_masked": "categorical",
+      "date": "timestamp"
+    },
+    "eligibilities": {
+      "id": "numerical",
+      "nct_id": "numerical",
+      "sampling_method": "categorical",
+      "gender": "categorical",
+      "minimum_age": "text_embedded",
+      "maximum_age": "text_embedded",
+      "healthy_volunteers": "categorical",
+      "population": "text_embedded",
+      "criteria": "text_embedded",
+      "gender_description": "text_embedded",
+      "gender_based": "categorical",
+      "adult": "categorical",
+      "child": "categorical",
+      "older_adult": "categorical",
+      "date": "timestamp"
+    },
+    "reported_event_totals": {
+      "id": "numerical",
+      "nct_id": "numerical",
+      "event_type": "categorical",
+      "classification": "categorical",
+      "subjects_affected": "numerical",
+      "subjects_at_risk": "numerical",
+      "date": "timestamp"
+    },
+    "conditions": {
+      "condition_id": "numerical",
+      "mesh_term": "text_embedded"
+    },
+    "facilities_studies": {
+      "id": "numerical",
+      "nct_id": "numerical",
+      "facility_id": "numerical",
+      "date": "timestamp"
+    },
+    "outcome_analyses": {
+      "id": "numerical",
+      "nct_id": "numerical",
+      "outcome_id": "numerical",
+      "non_inferiority_type": "text_embedded",
+      "non_inferiority_description": "text_embedded",
+      "param_type": "text_embedded",
+      "param_value": "numerical",
+      "dispersion_type": "categorical",
+      "dispersion_value": "numerical",
+      "p_value_modifier": "categorical",
+      "p_value": "numerical",
+      "ci_n_sides": "text_embedded",
+      "ci_percent": "numerical",
+      "ci_lower_limit": "numerical",
+      "ci_upper_limit": "numerical",
+      "p_value_description": "text_embedded",
+      "method": "text_embedded",
+      "method_description": "text_embedded",
+      "estimate_description": "text_embedded",
+      "groups_description": "text_embedded",
+      "other_analysis_description": "text_embedded",
+      "date": "timestamp"
+    },
+    "sponsors": {
+      "sponsor_id": "numerical",
+      "name": "text_embedded",
+      "agency_class": "text_embedded"
+    },
+    "conditions_studies": {
+      "id": "numerical",
+      "nct_id": "numerical",
+      "condition_id": "numerical",
+      "date": "timestamp"
+    },
+    "interventions_studies": {
+      "id": "numerical",
+      "nct_id": "numerical",
+      "intervention_id": "numerical",
+      "date": "timestamp"
+    },
+    "sponsors_studies": {
+      "id": "numerical",
+      "nct_id": "numerical",
+      "sponsor_id": "numerical",
+      "lead_or_collaborator": "categorical",
+      "date": "timestamp"
+    },
+    "interventions": {
+      "intervention_id": "numerical",
+      "mesh_term": "text_embedded"
+    }
+  },
+  "rel-amazon": {
+    "product": {
+      "product_id": "numerical",
+      "category": "multicategorical",
+      "brand": "text_embedded",
+      "title": "text_embedded",
+      "description": "text_embedded",
+      "price": "numerical"
+    },
+    "customer": {
+      "customer_id": "numerical",
+      "customer_name": "text_embedded"
+    },
+    "review": {
+      "review_time": "timestamp",
+      "customer_id": "numerical",
+      "product_id": "numerical",
+      "rating": "numerical",
+      "verified": "categorical",
+      "review_text": "text_embedded",
+      "summary": "text_embedded"
+    }
+  },
+  "rel-f1": {
+    "constructor_results": {
+      "constructorResultsId": "numerical",
+      "raceId": "numerical",
+      "constructorId": "numerical",
+      "points": "numerical",
+      "date": "timestamp"
+    },
+    "qualifying": {
+      "qualifyId": "numerical",
+      "raceId": "numerical",
+      "driverId": "numerical",
+      "constructorId": "numerical",
+      "number": "numerical",
+      "position": "numerical",
+      "date": "timestamp"
+    },
+    "standings": {
+      "driverStandingsId": "numerical",
+      "raceId": "numerical",
+      "driverId": "numerical",
+      "points": "numerical",
+      "position": "numerical",
+      "wins": "numerical",
+      "date": "timestamp"
+    },
+    "constructors": {
+      "constructorId": "numerical",
+      "constructorRef": "text_embedded",
+      "name": "text_embedded",
+      "nationality": "text_embedded"
+    },
+    "constructor_standings": {
+      "constructorStandingsId": "numerical",
+      "raceId": "numerical",
+      "constructorId": "numerical",
+      "points": "numerical",
+      "position": "numerical",
+      "wins": "numerical",
+      "date": "timestamp"
+    },
+    "drivers": {
+      "driverId": "numerical",
+      "driverRef": "text_embedded",
+      "code": "text_embedded",
+      "forename": "text_embedded",
+      "surname": "text_embedded",
+      "dob": "timestamp",
+      "nationality": "text_embedded"
+    },
+    "circuits": {
+      "circuitId": "numerical",
+      "circuitRef": "text_embedded",
+      "name": "text_embedded",
+      "location": "text_embedded",
+      "country": "text_embedded",
+      "lat": "numerical",
+      "lng": "numerical",
+      "alt": "numerical"
+    },
+    "results": {
+      "resultId": "numerical",
+      "raceId": "numerical",
+      "driverId": "numerical",
+      "constructorId": "numerical",
+      "number": "numerical",
+      "grid": "numerical",
+      "position": "numerical",
+      "positionOrder": "numerical",
+      "points": "numerical",
+      "laps": "numerical",
+      "milliseconds": "numerical",
+      "fastestLap": "numerical",
+      "rank": "numerical",
+      "statusId": "numerical",
+      "date": "timestamp"
+    },
+    "races": {
+      "raceId": "numerical",
+      "year": "categorical",
+      "round": "numerical",
+      "circuitId": "numerical",
+      "name": "text_embedded",
+      "date": "timestamp",
+      "time": "timestamp"
+    }
+  },
+  "rel-event": {
+    "event_attendees": {
+      "Unnamed: 0": "numerical",
+      "event": "numerical",
+      "status": "categorical",
+      "user_id": "numerical",
+      "start_time": "timestamp"
+    },
+    "users": {
+      "user_id": "numerical",
+      "locale": "text_embedded",
+      "birthyear": "numerical",
+      "gender": "categorical",
+      "joinedAt": "timestamp",
+      "location": "text_embedded",
+      "timezone": "numerical"
+    },
+    "user_friends": {
+      "Unnamed: 0": "numerical",
+      "user": "numerical",
+      "friend": "numerical"
+    },
+    "events": {
+      "event_id": "numerical",
+      "start_time": "timestamp",
+      "city": "text_embedded",
+      "state": "text_embedded",
+      "zip": "text_embedded",
+      "country": "text_embedded",
+      "lat": "numerical",
+      "lng": "numerical",
+      "c_1": "numerical",
+      "c_2": "numerical",
+      "c_3": "numerical",
+      "c_4": "numerical",
+      "c_5": "numerical",
+      "c_6": "numerical",
+      "c_7": "numerical",
+      "c_8": "numerical",
+      "c_9": "numerical",
+      "c_10": "numerical",
+      "c_11": "numerical",
+      "c_12": "numerical",
+      "c_13": "numerical",
+      "c_14": "numerical",
+      "c_15": "numerical",
+      "c_16": "numerical",
+      "c_17": "numerical",
+      "c_18": "numerical",
+      "c_19": "numerical",
+      "c_20": "numerical",
+      "c_21": "numerical",
+      "c_22": "numerical",
+      "c_23": "numerical",
+      "c_24": "numerical",
+      "c_25": "numerical",
+      "c_26": "numerical",
+      "c_27": "numerical",
+      "c_28": "numerical",
+      "c_29": "numerical",
+      "c_30": "numerical",
+      "c_31": "numerical",
+      "c_32": "numerical",
+      "c_33": "numerical",
+      "c_34": "numerical",
+      "c_35": "numerical",
+      "c_36": "numerical",
+      "c_37": "numerical",
+      "c_38": "numerical",
+      "c_39": "categorical",
+      "c_40": "numerical",
+      "c_41": "numerical",
+      "c_42": "numerical",
+      "c_43": "numerical",
+      "c_44": "numerical",
+      "c_45": "numerical",
+      "c_46": "numerical",
+      "c_47": "numerical",
+      "c_48": "numerical",
+      "c_49": "numerical",
+      "c_50": "numerical",
+      "c_51": "numerical",
+      "c_52": "numerical",
+      "c_53": "numerical",
+      "c_54": "numerical",
+      "c_55": "numerical",
+      "c_56": "numerical",
+      "c_57": "numerical",
+      "c_58": "numerical",
+      "c_59": "numerical",
+      "c_60": "numerical",
+      "c_61": "numerical",
+      "c_62": "numerical",
+      "c_63": "numerical",
+      "c_64": "numerical",
+      "c_65": "numerical",
+      "c_66": "numerical",
+      "c_67": "numerical",
+      "c_68": "numerical",
+      "c_69": "numerical",
+      "c_70": "numerical",
+      "c_71": "numerical",
+      "c_72": "numerical",
+      "c_73": "numerical",
+      "c_74": "numerical",
+      "c_75": "numerical",
+      "c_76": "numerical",
+      "c_77": "numerical",
+      "c_78": "numerical",
+      "c_79": "numerical",
+      "c_80": "numerical",
+      "c_81": "numerical",
+      "c_82": "numerical",
+      "c_83": "numerical",
+      "c_84": "numerical",
+      "c_85": "numerical",
+      "c_86": "numerical",
+      "c_87": "numerical",
+      "c_88": "numerical",
+      "c_89": "numerical",
+      "c_90": "numerical",
+      "c_91": "numerical",
+      "c_92": "numerical",
+      "c_93": "numerical",
+      "c_94": "numerical",
+      "c_95": "numerical",
+      "c_96": "numerical",
+      "c_97": "numerical",
+      "c_98": "categorical",
+      "c_99": "numerical",
+      "c_100": "numerical",
+      "c_other": "numerical"
+    },
+    "event_interest": {
+      "user": "numerical",
+      "event": "numerical",
+      "invited": "categorical",
+      "timestamp": "timestamp",
+      "interested": "categorical",
+      "not_interested": "categorical"
+    }
+  },
+  "rel-avito": {
+    "UserInfo": {
+      "UserID": "numerical",
+      "UserAgentID": "numerical",
+      "UserAgentOSID": "numerical",
+      "UserDeviceID": "numerical",
+      "UserAgentFamilyID": "numerical"
+    },
+    "Location": {
+      "LocationID": "numerical",
+      "Level": "numerical",
+      "RegionID": "numerical",
+      "CityID": "numerical"
+    },
+    "PhoneRequestsStream": {
+      "UserID": "numerical",
+      "IPID": "numerical",
+      "AdID": "numerical",
+      "PhoneRequestDate": "timestamp"
+    },
+    "SearchInfo": {
+      "UserID": "numerical",
+      "SearchID": "numerical",
+      "SearchDate": "timestamp",
+      "IPID": "numerical",
+      "IsUserLoggedOn": "numerical",
+      "SearchQuery": "text_embedded",
+      "LocationID": "numerical",
+      "CategoryID": "numerical"
+    },
+    "Category": {
+      "CategoryID": "numerical",
+      "Level": "numerical",
+      "ParentCategoryID": "numerical",
+      "SubcategoryID": "numerical"
+    },
+    "SearchStream": {
+      "SearchID": "numerical",
+      "AdID": "numerical",
+      "Position": "numerical",
+      "ObjectType": "numerical",
+      "HistCTR": "numerical",
+      "IsClick": "numerical",
+      "SearchDate": "timestamp"
+    },
+    "VisitStream": {
+      "UserID": "numerical",
+      "IPID": "numerical",
+      "AdID": "numerical",
+      "ViewDate": "timestamp"
+    },
+    "AdsInfo": {
+      "AdID": "numerical",
+      "LocationID": "numerical",
+      "CategoryID": "numerical",
+      "Price": "numerical",
+      "Title": "text_embedded",
+      "IsContext": "numerical"
+    }
+  },
+  "rel-hm": {
+    "article": {
+      "article_id": "numerical",
+      "product_code": "numerical",
+      "prod_name": "text_embedded",
+      "product_type_no": "numerical",
+      "product_type_name": "text_embedded",
+      "product_group_name": "text_embedded",
+      "graphical_appearance_no": "numerical",
+      "graphical_appearance_name": "text_embedded",
+      "colour_group_code": "numerical",
+      "colour_group_name": "text_embedded",
+      "perceived_colour_value_id": "numerical",
+      "perceived_colour_value_name": "text_embedded",
+      "perceived_colour_master_id": "numerical",
+      "perceived_colour_master_name": "text_embedded",
+      "department_no": "numerical",
+      "department_name": "text_embedded",
+      "index_code": "categorical",
+      "index_name": "categorical",
+      "index_group_no": "categorical",
+      "index_group_name": "categorical",
+      "section_no": "numerical",
+      "section_name": "text_embedded",
+      "garment_group_no": "categorical",
+      "garment_group_name": "categorical",
+      "detail_desc": "text_embedded"
+    },
+    "customer": {
+      "customer_id": "numerical",
+      "FN": "categorical",
+      "Active": "categorical",
+      "club_member_status": "categorical",
+      "fashion_news_frequency": "text_embedded",
+      "age": "numerical",
+      "postal_code": "text_embedded"
+    },
+    "transactions": {
+      "t_dat": "timestamp",
+      "customer_id": "numerical",
+      "article_id": "numerical",
+      "price": "numerical",
+      "sales_channel_id": "categorical"
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "stage1": {
+    "top3": {
+      "path": "cache/align_checkpoints/top3/top3_align.pt",
+      "sha256": "91d3373eb8d2c6a630ba8760458cc205c43de2641b0d12891a5879b42b30bcf8"
+    },
+    "dnf": {
+      "path": "cache/align_checkpoints/dnf/dnf_align.pt",
+      "sha256": "13692304b0813eecf4a4c8270ef1acd006264de819f9e0080d152aa9fbf8c2d2"
+    },
+    "ignore": {
+      "path": "cache/align_checkpoints/ignore/ignore_align.pt",
+      "sha256": "3f969f7827a4f60dc3281ab2f9539763f381050ff70642f2a85e1591b640445f"
+    },
+    "repeat": {
+      "path": "cache/align_checkpoints/repeat/repeat_align.pt",
+      "sha256": "3c4db917d296d88050aa51ccbd65ff0c5fcdc636bce2d9861e1d26efc81bda04"
+    },
+    "visits": {
+      "path": "cache/align_checkpoints/visits/visits_align.pt",
+      "sha256": "801638274b405a1ce15ee1ed89764ee2b999951c024c0d97e860d35dd7f6ae50"
+    },
+    "clicks": {
+      "path": "cache/align_checkpoints/clicks/clicks_align.pt",
+      "sha256": "a6c055b77dcfa50c7f08428aa5f0a9afd0d12cfe599183bdcf3b905347ed1b92"
+    },
+    "churn": {
+      "path": "cache/align_checkpoints/churn/churn_align.pt",
+      "sha256": "b7a43e1c538e1a34779268f7e9b0d8fb0e12328706bda75b6a3699fb62a39098"
+    },
+    "engagement": {
+      "path": "cache/align_checkpoints/engagement/engagement_align.pt",
+      "sha256": "c8f397224d990a78f5ecb56c82b19fb8be945e05aa4d22bb4cd9f0e1193274ad"
+    },
+    "badge": {
+      "path": "cache/align_checkpoints/badge/badge_align.pt",
+      "sha256": "0d4d569d8d37714018e394ea7977dc75b4e1359343b125a5398da57829b75379"
+    },
+    "outcome": {
+      "path": "cache/align_checkpoints/outcome/outcome_align.pt",
+      "sha256": "2b1ac2f2057a7dfbeb1d4f18a2f33f55c6d62f0a5315ff9099ce9cd548624f3a"
+    },
+    "user-churn": {
+      "path": "cache/align_checkpoints/user-churn/user-churn_align.pt",
+      "sha256": "c4603d2ed6424ae1d1b78df84058be0d3521eba59852bbeae0ab9605d1cbf58d"
+    },
+    "item-churn": {
+      "path": "cache/align_checkpoints/item-churn/item-churn_align.pt",
+      "sha256": "2ad9fe67e943f89935de81f2a6506fdca8f02efc429ba8426d3fb8cc48d3b98d"
+    }
+  },
+  "stage2": {
+    "top3": {
+      "path": "cache/cell_checkpoints/top3/top3_cell.pt",
+      "sha256": "94a0d231613314fc4569e5db8493ac7952fed41f3b8554131c02bafd02042fb8"
+    },
+    "dnf": {
+      "path": "cache/cell_checkpoints/dnf/dnf_cell.pt",
+      "sha256": "58b05ce0a90c16b279603b361e48cd6a176b06943c774cb2cf5d8e56bcf186f4"
+    },
+    "ignore": {
+      "path": "cache/cell_checkpoints/ignore/ignore_cell.pt",
+      "sha256": "aa368313134f94b8dde9dbe3288cecbb3a8f0731109b14599f8f6cf794384f10"
+    },
+    "repeat": {
+      "path": "cache/cell_checkpoints/repeat/repeat_cell.pt",
+      "sha256": "3e5f21c5bd84121bd7bcca90b2bdb4271cd6ff6fd2019ea386d5db3da177582e"
+    },
+    "visits": {
+      "path": "cache/cell_checkpoints/visits/visits_cell.pt",
+      "sha256": "7d048cfc6953aaa9be04588a58010b4268b58ba7ceefb1b09cf49fb6d2e3f066"
+    },
+    "clicks": {
+      "path": "cache/cell_checkpoints/clicks/clicks_cell.pt",
+      "sha256": "10badcc1fde6e14492553e7ed9bdb5f48548e94bd7cff846c9ebf3a5f5cf10f7"
+    },
+    "churn": {
+      "path": "cache/cell_checkpoints/churn/churn_cell.pt",
+      "sha256": "96cb42704b39c9ad061bf6b6f119bca586734777707ad05b9805dcca9d246ebd"
+    },
+    "engagement": {
+      "path": "cache/cell_checkpoints/engagement/engagement_cell.pt",
+      "sha256": "8c2ccda6b30a40b735e209f14a3a23cec7070cfc12fdb0e676934556a0709024"
+    },
+    "badge": {
+      "path": "cache/cell_checkpoints/badge/badge_cell.pt",
+      "sha256": "d42d5b4967374450aad9c0157c0d8fbd2277e79c5a69204f479228428fc69e1c"
+    },
+    "outcome": {
+      "path": "cache/cell_checkpoints/outcome/outcome_cell.pt",
+      "sha256": "c6fd7755d0a89827410c5be5c3f7e8c65a91f64d72f671102efc2828e496adaf"
+    },
+    "user-churn": {
+      "path": "cache/cell_checkpoints/user-churn/user-churn_cell.pt",
+      "sha256": "8b2ff46699b4d14b3b8f52afc6098a2563b609d733a8b3531d402436dd1be09e"
+    },
+    "item-churn": {
+      "path": "cache/cell_checkpoints/item-churn/item-churn_cell.pt",
+      "sha256": "a7ad07404e94e60b5c95476e4bece4ffa6800a9ae48601fc8444bea69f93b4d4"
+    }
+  },
+  "final": {
+    "top3": {
+      "path": "cache/aligned_cell_checkpoints/top3/top3_cell.pt",
+      "sha256": "8dc3928392ad40adcf5bf7301331cfb52912983a221df56a1e7b04b1922fad05"
+    },
+    "dnf": {
+      "path": "cache/aligned_cell_checkpoints/dnf/dnf_cell.pt",
+      "sha256": "80a449114505a436975b50128d1b18a762d757af7db5d317ec1e14c914efe30b"
+    },
+    "ignore": {
+      "path": "cache/aligned_cell_checkpoints/ignore/ignore_cell.pt",
+      "sha256": "24047f515980c34d9470f89d2df992df38ccba770f567e89ed3d812aa123c733"
+    },
+    "repeat": {
+      "path": "cache/aligned_cell_checkpoints/repeat/repeat_cell.pt",
+      "sha256": "7e7e227055ee9cc1dc0d27bb64852125616746beb38079c13ea4eb6b8c68e1a2"
+    },
+    "visits": {
+      "path": "cache/aligned_cell_checkpoints/visits/visits_cell.pt",
+      "sha256": "abdd4b479aca450291b45cbfb083be3d17e71867002a2a1e15cf4325ad201d64"
+    },
+    "clicks": {
+      "path": "cache/aligned_cell_checkpoints/clicks/clicks_cell.pt",
+      "sha256": "4c8621ba5c534f01ddc7a35d47fee65dddba606fc447362fb6549f404c7bbe08"
+    },
+    "churn": {
+      "path": "cache/aligned_cell_checkpoints/churn/churn_cell.pt",
+      "sha256": "8b19c8973af8251c51754a3d0f9d45c0842724934b4da8ab0d90b98d38d51641"
+    },
+    "engagement": {
+      "path": "cache/aligned_cell_checkpoints/engagement/engagement_cell.pt",
+      "sha256": "f6bb11b9b3966512b26b9e678b72926c86fce406ebd288c460fb335bb79184f4"
+    },
+    "badge": {
+      "path": "cache/aligned_cell_checkpoints/badge/badge_cell.pt",
+      "sha256": "a90f73610a234c1b8539ce3f7d44ddf44aff50da649084cd6a961a8424defb9c"
+    },
+    "outcome": {
+      "path": "cache/aligned_cell_checkpoints/outcome/outcome_cell.pt",
+      "sha256": "07e63534ca3b72d24c803c3668958cc42822406caa3b50d1be1b3c2fe60f8364"
+    },
+    "user-churn": {
+      "path": "cache/aligned_cell_checkpoints/user-churn/user-churn_cell.pt",
+      "sha256": "be2d18781105a6179149f4d4f50778b93250ad49dd8048b6d341051dfe782888"
+    },
+    "item-churn": {
+      "path": "cache/aligned_cell_checkpoints/item-churn/item-churn_cell.pt",
+      "sha256": "abbaa0060c767d67a3fe48bb5e0d11825dc279736a6715404ae99a3770743166"
+    }
+  }
+}

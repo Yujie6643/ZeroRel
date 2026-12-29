@@ -1,0 +1,687 @@
+{
+  "top3": {
+    "dataset": "rel-f1",
+    "name": "driver-top3",
+    "entity": "drivers",
+    "entity_col": "driverId",
+    "target": "qualifying",
+    "time": "date",
+    "graph_end": "2010-01-01",
+    "stage1": {
+      "neighbors": [
+        32,
+        8
+      ],
+      "other_neighbors": 8,
+      "strategy": "last",
+      "eval_batch": 128,
+      "threads": 2,
+      "deterministic": true,
+      "mask_query_row": false,
+      "primary_relation": [
+        "qualifying",
+        "f2p_driverId",
+        "drivers"
+      ],
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 16,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "binary"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 16,
+      "threads": 1,
+      "deterministic": true,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "binary"
+    }
+  },
+  "dnf": {
+    "dataset": "rel-f1",
+    "name": "driver-dnf",
+    "entity": "drivers",
+    "entity_col": "driverId",
+    "target": "did_not_finish",
+    "time": "date",
+    "graph_end": "2010-01-01",
+    "stage1": {
+      "neighbors": [
+        32,
+        8
+      ],
+      "other_neighbors": 8,
+      "strategy": "last",
+      "eval_batch": 128,
+      "threads": 2,
+      "deterministic": true,
+      "mask_query_row": false,
+      "primary_relation": [
+        "results",
+        "f2p_driverId",
+        "drivers"
+      ],
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 16,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "binary"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 16,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "binary"
+    }
+  },
+  "ignore": {
+    "dataset": "rel-event",
+    "name": "user-ignore",
+    "entity": "users",
+    "entity_col": "user",
+    "target": "target",
+    "time": "timestamp",
+    "graph_end": "2012-11-29",
+    "val_date": "2012-11-14",
+    "stage1": {
+      "neighbors": [
+        96,
+        24
+      ],
+      "other_neighbors": 48,
+      "strategy": "last",
+      "eval_batch": 256,
+      "threads": 3,
+      "deterministic": false,
+      "mask_query_row": false,
+      "primary_relation": [
+        "event_attendees",
+        "f2p_user_id",
+        "users"
+      ],
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 64,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "binary"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 64,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "binary"
+    }
+  },
+  "repeat": {
+    "dataset": "rel-event",
+    "name": "user-repeat",
+    "entity": "users",
+    "entity_col": "user",
+    "target": "target",
+    "time": "timestamp",
+    "graph_end": "2012-11-29",
+    "stage1": {
+      "neighbors": [
+        16,
+        8
+      ],
+      "other_neighbors": 2,
+      "strategy": "last",
+      "eval_batch": 128,
+      "threads": 2,
+      "deterministic": true,
+      "mask_query_row": true,
+      "primary_relation": [
+        "event_attendees",
+        "f2p_user_id",
+        "users"
+      ],
+      "drop_export_index": true,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 64,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "full"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 64,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": true,
+      "time_unit_days": 1,
+      "readout": "full"
+    }
+  },
+  "visits": {
+    "dataset": "rel-avito",
+    "name": "user-visits",
+    "entity": "UserInfo",
+    "entity_col": "UserID",
+    "target": "num_click",
+    "time": "timestamp",
+    "graph_end": "2015-05-14",
+    "stage1": {
+      "neighbors": [
+        128,
+        32
+      ],
+      "other_neighbors": 2,
+      "strategy": "last",
+      "eval_batch": 256,
+      "threads": 3,
+      "deterministic": true,
+      "mask_query_row": true,
+      "primary_relation": [
+        "VisitStream",
+        "f2p_UserID",
+        "UserInfo"
+      ],
+      "drop_export_index": false,
+      "time_unit_days": 2.0,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 128,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "binary"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 128,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 2.0,
+      "readout": "binary"
+    }
+  },
+  "clicks": {
+    "dataset": "rel-avito",
+    "name": "user-clicks",
+    "entity": "UserInfo",
+    "entity_col": "UserID",
+    "target": "num_click",
+    "time": "timestamp",
+    "graph_end": "2015-05-14",
+    "stage1": {
+      "neighbors": [
+        48,
+        12
+      ],
+      "other_neighbors": 4,
+      "strategy": "last",
+      "eval_batch": 256,
+      "threads": 3,
+      "deterministic": true,
+      "mask_query_row": true,
+      "primary_relation": [
+        "SearchInfo",
+        "f2p_UserID",
+        "UserInfo"
+      ],
+      "drop_export_index": false,
+      "time_unit_days": 2.0,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 128,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "binary"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 128,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 2.0,
+      "readout": "binary"
+    }
+  },
+  "churn": {
+    "dataset": "rel-hm",
+    "name": "user-churn",
+    "entity": "customer",
+    "entity_col": "customer_id",
+    "target": "churn",
+    "time": "timestamp",
+    "graph_end": "2020-09-14",
+    "stage1": {
+      "neighbors": [
+        48,
+        8
+      ],
+      "other_neighbors": 128,
+      "strategy": "last",
+      "eval_batch": 256,
+      "threads": 3,
+      "deterministic": false,
+      "mask_query_row": false,
+      "primary_relation": [
+        "transactions",
+        "f2p_customer_id",
+        "customer"
+      ],
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 128,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "binary"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 128,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "binary"
+    }
+  },
+  "engagement": {
+    "dataset": "rel-stack",
+    "name": "user-engagement",
+    "entity": "users",
+    "entity_col": "OwnerUserId",
+    "target": "contribution",
+    "time": "timestamp",
+    "graph_end": "2021-01-01",
+    "stage1": {
+      "neighbors": [
+        48,
+        12
+      ],
+      "other_neighbors": 128,
+      "strategy": "last",
+      "eval_batch": 384,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "primary_relation": [
+        "posts",
+        "f2p_OwnerUserId",
+        "users"
+      ],
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 256,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 256,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    }
+  },
+  "badge": {
+    "dataset": "rel-stack",
+    "name": "user-badge",
+    "entity": "users",
+    "entity_col": "UserId",
+    "target": "WillGetBadge",
+    "time": "timestamp",
+    "graph_end": "2021-01-01",
+    "stage1": {
+      "neighbors": [
+        48,
+        12
+      ],
+      "other_neighbors": 128,
+      "strategy": "last",
+      "eval_batch": 256,
+      "threads": 3,
+      "deterministic": false,
+      "mask_query_row": false,
+      "primary_relation": [
+        "badges",
+        "f2p_UserId",
+        "users"
+      ],
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 256,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 256,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    }
+  },
+  "outcome": {
+    "dataset": "rel-trial",
+    "name": "study-outcome",
+    "entity": "studies",
+    "entity_col": "nct_id",
+    "target": "outcome",
+    "time": "timestamp",
+    "graph_end": "2021-01-01",
+    "stage1": {
+      "neighbors": [
+        64,
+        16
+      ],
+      "other_neighbors": 128,
+      "strategy": "uniform",
+      "eval_batch": 96,
+      "threads": 3,
+      "deterministic": false,
+      "mask_query_row": false,
+      "primary_relation": [
+        "designs",
+        "f2p_nct_id",
+        "studies"
+      ],
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 128,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "uniform",
+      "eval_batch": 128,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    }
+  },
+  "user-churn": {
+    "dataset": "rel-amazon",
+    "name": "user-churn",
+    "entity": "customer",
+    "entity_col": "customer_id",
+    "target": "churn",
+    "time": "timestamp",
+    "graph_end": "2016-01-01",
+    "stage1": {
+      "neighbors": [
+        64,
+        16
+      ],
+      "other_neighbors": 128,
+      "strategy": "last",
+      "eval_batch": 512,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "primary_relation": [
+        "review",
+        "f2p_customer_id",
+        "customer"
+      ],
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 512,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 512,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    }
+  },
+  "item-churn": {
+    "dataset": "rel-amazon",
+    "name": "item-churn",
+    "entity": "product",
+    "entity_col": "product_id",
+    "target": "churn",
+    "time": "timestamp",
+    "graph_end": "2016-01-01",
+    "stage1": {
+      "neighbors": [
+        64,
+        16
+      ],
+      "other_neighbors": 128,
+      "strategy": "last",
+      "eval_batch": 384,
+      "threads": 3,
+      "deterministic": false,
+      "mask_query_row": false,
+      "primary_relation": [
+        "review",
+        "f2p_product_id",
+        "product"
+      ],
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "stage2": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 256,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    },
+    "final": {
+      "neighbors": [
+        128,
+        64
+      ],
+      "strategy": "last",
+      "eval_batch": 256,
+      "threads": 4,
+      "deterministic": false,
+      "mask_query_row": false,
+      "drop_export_index": false,
+      "time_unit_days": 1,
+      "readout": "mixed"
+    }
+  }
+}

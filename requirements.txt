@@ -1,0 +1,22 @@
+--extra-index-url https://download.pytorch.org/whl/cu118
+--find-links https://data.pyg.org/whl/torch-2.1.0+cu118.html
+torch==2.1.2+cu118
+torch-geometric==2.8.0
+pyg-lib==0.4.0+pt21cu118
+torch-scatter==2.1.2+pt21cu118
+torch-sparse==0.6.18+pt21cu118
+numpy==1.26.4
+pandas==2.3.3
+pyarrow==24.0.0
+scikit-learn==1.7.2
+scipy==1.15.3
+transformers==4.37.2
+tokenizers==0.15.2
+huggingface-hub==0.36.2
+accelerate==0.27.2
+peft==0.8.2
+safetensors==0.8.0
+sentencepiece==0.2.1
+Pillow==12.3.0
+sentence-transformers==2.7.0
+tqdm==4.68.2
